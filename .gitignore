@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+venv/
+.venv/
+
+# Environment secrets
+.env
+
+# Scraper debug outputs
+data/debug_state.png
+data/error_screenshot.png
+data/live_scraped_flights.csv
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
